@@ -1,0 +1,386 @@
+[
+  {
+    "quiz_id": "qz_a71f8d38",
+    "attempt_id": "ace7b59c",
+    "title": "Machine Learning and AI Fundamentals Quiz",
+    "topic": "Machine Learning & AI",
+    "submitted_at": "2026-12-21T14:19:45.385Z",
+    "total_questions": 8,
+    "correct_answers": 3,
+    "incorrect_answers": 5,
+    "unanswered_questions": 0,
+    "total_marks": 3,
+    "percentage": 37.5,
+    "performance_status": "Requires Practice",
+    "by_type": [
+      {
+        "key": "mcq",
+        "label": "MCQ",
+        "total": 8,
+        "correct": 3,
+        "accuracy": 38
+      }
+    ],
+    "by_difficulty": [
+      {
+        "key": "medium",
+        "label": "Medium",
+        "total": 5,
+        "correct": 2,
+        "accuracy": 40
+      },
+      {
+        "key": "easy",
+        "label": "Easy",
+        "total": 1,
+        "correct": 0,
+        "accuracy": 0
+      },
+      {
+        "key": "hard",
+        "label": "Hard",
+        "total": 2,
+        "correct": 1,
+        "accuracy": 50
+      }
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "type": "mcq",
+        "question": "What enables computer systems in Machine Learning to improve their performance on tasks?",
+        "options": [
+          "Learning patterns from data without being explicitly programmed for every rule",
+          "Memorizing noise inside unseen test data rather than training data",
+          "Processing sequences strictly word by word without self-attention",
+          "Discovering hidden structures exclusively through rewards and penalties"
+        ],
+        "difficulty": "medium",
+        "difficulty_reason": "Tests conceptual understanding (\"enables\")",
+        "user_answer": "Learning patterns from data without being explicitly programmed for every rule",
+        "correct_answer": "Learning patterns from data without being explicitly programmed for every rule",
+        "is_correct": true,
+        "is_unanswered": false,
+        "explanation": "Machine Learning is a subfield of Artificial Intelligence that enables computer systems to learn patterns from data rather than relying on explicit rules programmed for every situation.",
+        "source_excerpt": "Machine Learning is a subfield of Artificial Intelligence that enables computer systems to learn patterns from data and improve performance without being explicitly programmed for every rule."
+      },
+      {
+        "id": 2,
+        "type": "mcq",
+        "question": "Which of the following is listed as a common algorithm used in supervised learning?",
+        "options": [
+          "Named entity recognition",
+          "K-Means",
+          "Principal Component Analysis",
+          "Decision trees"
+        ],
+        "difficulty": "easy",
+        "difficulty_reason": "Direct factual recall or foundational definition check.",
+        "user_answer": "Named entity recognition",
+        "correct_answer": "Decision trees",
+        "is_correct": false,
+        "is_unanswered": false,
+        "explanation": "Decision trees are listed alongside linear regression, support vector machines, and neural networks as common supervised algorithms. K-Means and Principal Component Analysis are unsupervised methods, while named entity recognition is an NLP preprocessing step.",
+        "source_excerpt": "Common supervised algorithms include linear regression, decision trees, support vector machines, and neural networks."
+      },
+      {
+        "id": 3,
+        "type": "mcq",
+        "question": "Which of the following is identified as a key preprocessing step in Natural Language Processing?",
+        "options": [
+          "Dropout",
+          "Regularization",
+          "Cross-validation",
+          "Lemmatization"
+        ],
+        "difficulty": "medium",
+        "difficulty_reason": "Tests conceptual understanding (\"process\")",
+        "user_answer": "Cross-validation",
+        "correct_answer": "Lemmatization",
+        "is_correct": false,
+        "is_unanswered": false,
+        "explanation": "Natural Language Processing relies on tokenization, stopword removal, lemmatization, and named entity recognition for preprocessing. Regularization, dropout, and cross-validation are used to mitigate overfitting.",
+        "source_excerpt": "Key preprocessing steps include tokenization, stopword removal, lemmatization, and named entity recognition."
+      },
+      {
+        "id": 4,
+        "type": "mcq",
+        "question": "How does Principal Component Analysis contribute to unsupervised learning on complex datasets?",
+        "options": [
+          "It partitions observations into groups based on similarity",
+          "It simplifies complex datasets while preserving important variance",
+          "It pairs input features with known output targets",
+          "It learns an optimal decision policy using rewards"
+        ],
+        "difficulty": "medium",
+        "difficulty_reason": "Tests conceptual understanding (\"how\")",
+        "user_answer": "It partitions observations into groups based on similarity",
+        "correct_answer": "It simplifies complex datasets while preserving important variance",
+        "is_correct": false,
+        "is_unanswered": false,
+        "explanation": "Principal Component Analysis is a dimensionality reduction technique that reduces dataset complexity while keeping important variance intact. Clustering methods such as K-Means are what partition observations by similarity.",
+        "source_excerpt": "dimensionality reduction techniques such as Principal Component Analysis simplify complex datasets while preserving important variance."
+      },
+      {
+        "id": 5,
+        "type": "mcq",
+        "question": "What distinguishes the data used in unsupervised learning from the data used in supervised learning?",
+        "options": [
+          "Unsupervised learning uses labeled datasets with known targets, while supervised learning operates on unlabeled data",
+          "Unsupervised learning operates on unlabeled data, while supervised learning uses labeled datasets with known output targets",
+          "Unsupervised learning reads sequences word by word, while supervised learning uses simultaneous self-attention",
+          "Unsupervised learning removes noise from test data, while supervised learning memorizes noise in training data"
+        ],
+        "difficulty": "hard",
+        "difficulty_reason": "Requires reasoning or comparison (\"distinguish\")",
+        "user_answer": "Unsupervised learning removes noise from test data, while supervised learning memorizes noise in training data",
+        "correct_answer": "Unsupervised learning operates on unlabeled data, while supervised learning uses labeled datasets with known output targets",
+        "is_correct": false,
+        "is_unanswered": false,
+        "explanation": "Supervised learning trains on labeled datasets pairing input features with known output targets, whereas unsupervised learning works with unlabeled data to uncover hidden structures, groupings, or compressed representations.",
+        "source_excerpt": "Unsupervised learning operates on unlabeled data to discover hidden structures, groupings, or compressed representations."
+      },
+      {
+        "id": 6,
+        "type": "mcq",
+        "question": "In reinforcement learning, how does an agent determine an optimal decision policy over time?",
+        "options": [
+          "By simplifying complex datasets with dimensionality reduction to preserve important variance",
+          "By interacting with an environment, performing actions, and receiving rewards or penalties",
+          "By applying tokenization, stopword removal, and lemmatization to raw human language",
+          "By training on labeled datasets paired with known output targets for regression"
+        ],
+        "difficulty": "medium",
+        "difficulty_reason": "Tests conceptual understanding (\"how\")",
+        "user_answer": "By interacting with an environment, performing actions, and receiving rewards or penalties",
+        "correct_answer": "By interacting with an environment, performing actions, and receiving rewards or penalties",
+        "is_correct": true,
+        "is_unanswered": false,
+        "explanation": "Reinforcement learning relies on an agent acting within an environment and receiving feedback in the form of rewards or penalties to learn an optimal decision policy over time.",
+        "source_excerpt": "an agent interacts with an environment, performs actions, and receives rewards or penalties in order to learn an optimal decision policy over time."
+      },
+      {
+        "id": 7,
+        "type": "mcq",
+        "question": "What specific advantage do self-attention mechanisms give modern transformer architectures when processing a sequence?",
+        "options": [
+          "They partition unlabeled token sequences into groups using Principal Component Analysis",
+          "They eliminate the need for tokenization and lemmatization in natural language processing",
+          "They weigh relationships between all tokens simultaneously rather than strictly word by word",
+          "They automatically prevent overfitting by replacing dropout, regularization, and cross-validation"
+        ],
+        "difficulty": "hard",
+        "difficulty_reason": "Tests conceptual understanding (\"process\")",
+        "user_answer": "They weigh relationships between all tokens simultaneously rather than strictly word by word",
+        "correct_answer": "They weigh relationships between all tokens simultaneously rather than strictly word by word",
+        "is_correct": true,
+        "is_unanswered": false,
+        "explanation": "Self-attention mechanisms allow transformer models to evaluate the relationships across all tokens in a sequence at the same time instead of processing the sequence strictly word by word.",
+        "source_excerpt": "Modern transformer architectures introduced self-attention mechanisms, allowing models to weigh relationships between all tokens in a sequence simultaneously rather than reading strictly word by word."
+      },
+      {
+        "id": 8,
+        "type": "mcq",
+        "question": "If a model memorizes noise in its training data and performs poorly on unseen test data, which combination of strategies directly mitigates this problem?",
+        "options": [
+          "Clustering, dimensionality reduction, rewards, and penalties",
+          "Linear regression, decision trees, support vector machines, and neural networks",
+          "Cross-validation, regularization, dropout, and larger representative datasets",
+          "Tokenization, stopword removal, lemmatization, and named entity recognition"
+        ],
+        "difficulty": "medium",
+        "difficulty_reason": "Longer multi-clause prompt",
+        "user_answer": "Clustering, dimensionality reduction, rewards, and penalties",
+        "correct_answer": "Cross-validation, regularization, dropout, and larger representative datasets",
+        "is_correct": false,
+        "is_unanswered": false,
+        "explanation": "Memorizing training noise and performing poorly on unseen test data describes overfitting. Engineers address overfitting by applying cross-validation, regularization, dropout, and larger representative datasets.",
+        "source_excerpt": "Overfitting occurs when a model memorizes noise in its training data and performs poorly on unseen test data; engineers mitigate overfitting using cross-validation, regularization, dropout, and larger representative datasets."
+      }
+    ]
+  },
+  {
+    "quiz_id": "qz_16dfa959",
+    "attempt_id": "7974b82d",
+    "title": "Fundamentals of Machine Learning and NLP",
+    "topic": "Machine Learning & AI",
+    "submitted_at": "2026-12-21T14:16:14.211Z",
+    "total_questions": 8,
+    "correct_answers": 0,
+    "incorrect_answers": 0,
+    "unanswered_questions": 8,
+    "total_marks": 0,
+    "percentage": 0,
+    "performance_status": "Requires Practice",
+    "by_type": [
+      {
+        "key": "mcq",
+        "label": "MCQ",
+        "total": 3,
+        "correct": 0,
+        "accuracy": 0
+      },
+      {
+        "key": "true_false",
+        "label": "True / False",
+        "total": 3,
+        "correct": 0,
+        "accuracy": 0
+      },
+      {
+        "key": "fill_blank",
+        "label": "Fill in the Blank",
+        "total": 2,
+        "correct": 0,
+        "accuracy": 0
+      }
+    ],
+    "by_difficulty": [
+      {
+        "key": "medium",
+        "label": "Medium",
+        "total": 3,
+        "correct": 0,
+        "accuracy": 0
+      },
+      {
+        "key": "easy",
+        "label": "Easy",
+        "total": 2,
+        "correct": 0,
+        "accuracy": 0
+      },
+      {
+        "key": "hard",
+        "label": "Hard",
+        "total": 3,
+        "correct": 0,
+        "accuracy": 0
+      }
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "type": "mcq",
+        "question": "What is the primary purpose of unsupervised learning according to the material?",
+        "options": [
+          "Train algorithms on labeled datasets paired with known output targets",
+          "Learn an optimal decision policy through rewards and penalties from an environment",
+          "Combine linguistics with statistical rules to generate human language",
+          "Discover hidden structures, groupings, or compressed representations in unlabeled data"
+        ],
+        "difficulty": "medium",
+        "difficulty_reason": "Tests conceptual understanding (\"purpose\")",
+        "user_answer": null,
+        "correct_answer": "Discover hidden structures, groupings, or compressed representations in unlabeled data",
+        "is_correct": false,
+        "is_unanswered": true,
+        "explanation": "Unlike supervised learning, unsupervised learning works with unlabeled data to uncover underlying patterns, groupings, or compressed representations.",
+        "source_excerpt": "Unsupervised learning operates on unlabeled data to discover hidden structures, groupings, or compressed representations."
+      },
+      {
+        "id": 2,
+        "type": "mcq",
+        "question": "Which method specifically simplifies complex datasets while preserving important variance?",
+        "options": [
+          "K-Means clustering",
+          "Named entity recognition",
+          "Support vector machines",
+          "Principal Component Analysis"
+        ],
+        "difficulty": "easy",
+        "difficulty_reason": "Direct factual recall or foundational definition check.",
+        "user_answer": null,
+        "correct_answer": "Principal Component Analysis",
+        "is_correct": false,
+        "is_unanswered": true,
+        "explanation": "Principal Component Analysis is a dimensionality reduction technique designed to simplify complex datasets while keeping important variance intact.",
+        "source_excerpt": "dimensionality reduction techniques such as Principal Component Analysis simplify complex datasets while preserving important variance."
+      },
+      {
+        "id": 3,
+        "type": "mcq",
+        "question": "When a model memorizes noise in its training data and underperforms on unseen test data, which set of techniques helps mitigate the problem?",
+        "options": [
+          "Linear regression, decision trees, support vector machines, and neural networks",
+          "Cross-validation, regularization, dropout, and larger representative datasets",
+          "K-Means clustering, Principal Component Analysis, rewards, and penalties",
+          "Tokenization, stopword removal, lemmatization, and named entity recognition"
+        ],
+        "difficulty": "hard",
+        "difficulty_reason": "Tests conceptual understanding (\"helps\")",
+        "user_answer": null,
+        "correct_answer": "Cross-validation, regularization, dropout, and larger representative datasets",
+        "is_correct": false,
+        "is_unanswered": true,
+        "explanation": "Memorizing training noise leads to overfitting on unseen data, which engineers address through cross-validation, regularization, dropout, and larger representative datasets.",
+        "source_excerpt": "Overfitting occurs when a model memorizes noise in its training data and performs poorly on unseen test data; engineers mitigate overfitting using cross-validation, regularization, dropout, and larger representative datasets."
+      },
+      {
+        "id": 4,
+        "type": "true_false",
+        "question": "Supervised learning algorithms train on labeled datasets that pair input features with known output targets.",
+        "difficulty": "easy",
+        "difficulty_reason": "Direct factual recall or foundational definition check.",
+        "user_answer": null,
+        "correct_answer": true,
+        "is_correct": false,
+        "is_unanswered": true,
+        "explanation": "Supervised learning relies on labeled data containing input features matched with known outputs, making it suitable for classification and regression.",
+        "source_excerpt": "In supervised learning, algorithms train on labeled datasets containing input features paired with known output targets, making it well suited for tasks such as classification and regression."
+      },
+      {
+        "id": 5,
+        "type": "true_false",
+        "question": "In reinforcement learning, an agent partitions unlabeled observations into similarity-based groups rather than interacting with an environment.",
+        "difficulty": "hard",
+        "difficulty_reason": "Requires reasoning or comparison (\"rather than\")",
+        "user_answer": null,
+        "correct_answer": false,
+        "is_correct": false,
+        "is_unanswered": true,
+        "explanation": "Partitioning observations into groups based on similarity describes clustering in unsupervised learning; reinforcement learning involves an agent interacting with an environment and receiving rewards or penalties to learn an optimal policy.",
+        "source_excerpt": "Reinforcement learning takes a different approach: an agent interacts with an environment, performs actions, and receives rewards or penalties in order to learn an optimal decision policy over time."
+      },
+      {
+        "id": 6,
+        "type": "true_false",
+        "question": "Modern transformer architectures introduced self-attention mechanisms so models can weigh relationships between all tokens in a sequence simultaneously instead of reading strictly word by word.",
+        "difficulty": "hard",
+        "difficulty_reason": "Tests conceptual understanding (\"mechanism\")",
+        "user_answer": null,
+        "correct_answer": true,
+        "is_correct": false,
+        "is_unanswered": true,
+        "explanation": "Self-attention mechanisms allow transformer models to evaluate relationships across every token in a sequence at the same time rather than strictly sequentially.",
+        "source_excerpt": "Modern transformer architectures introduced self-attention mechanisms, allowing models to weigh relationships between all tokens in a sequence simultaneously rather than reading strictly word by word."
+      },
+      {
+        "id": 7,
+        "type": "fill_blank",
+        "question": "Natural Language Processing combines linguistics and ______ so computers can analyze, interpret, and generate human language.",
+        "difficulty": "medium",
+        "difficulty_reason": "Tests conceptual understanding (\"process\")",
+        "user_answer": null,
+        "correct_answer": "machine learning",
+        "is_correct": false,
+        "is_unanswered": true,
+        "explanation": "Natural Language Processing merges the fields of linguistics and machine learning to enable computers to work with human language.",
+        "source_excerpt": "Natural Language Processing combines linguistics and machine learning so computers can analyze, interpret, and generate human language."
+      },
+      {
+        "id": 8,
+        "type": "fill_blank",
+        "question": "______ occurs when a model memorizes noise in its training data and performs poorly on unseen test data.",
+        "difficulty": "medium",
+        "difficulty_reason": "Longer multi-clause prompt",
+        "user_answer": null,
+        "correct_answer": "Overfitting",
+        "is_correct": false,
+        "is_unanswered": true,
+        "explanation": "Overfitting happens when a model fits too closely to noise in the training set, reducing its ability to generalize to unseen test data.",
+        "source_excerpt": "Overfitting occurs when a model memorizes noise in its training data and performs poorly on unseen test data"
+      }
+    ]
+  }
+]

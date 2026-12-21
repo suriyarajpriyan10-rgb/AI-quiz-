@@ -1,0 +1,6 @@
+{
+  "name": "AI Quiz Generator",
+  "description": "Automatically generate educational quizzes, answer keys, evaluations, and analytics from text, PDF, and TXT learning materials using NLP and Generative AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
