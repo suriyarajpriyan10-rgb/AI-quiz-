@@ -1,5 +1,162 @@
 [
   {
+    "id": "qz_0e09fca8",
+    "title": "Machine Learning and AI Concepts Quiz",
+    "topic": "Machine Learning & AI",
+    "created_at": "2026-12-21T14:38:00.598Z",
+    "question_count": 10,
+    "questions": [
+      {
+        "id": 1,
+        "type": "mcq",
+        "question": "Which of the following methods partitions observations into groups based on similarity?",
+        "options": [
+          "K-Means",
+          "Support vector machines",
+          "Linear regression",
+          "Decision trees"
+        ],
+        "correct_answer": "K-Means",
+        "difficulty": "easy",
+        "difficulty_reason": "Direct factual recall or foundational definition check.",
+        "explanation": "K-Means is a clustering method in unsupervised learning that partitions observations into groups based on similarity. Linear regression, decision trees, and support vector machines are supervised learning algorithms.",
+        "source_excerpt": "Clustering methods like K-Means partition observations into groups based on similarity"
+      },
+      {
+        "id": 2,
+        "type": "mcq",
+        "question": "How does Principal Component Analysis help process complex datasets?",
+        "options": [
+          "It pairs input features with known output targets",
+          "It removes stopwords and tokenizes raw text sequences",
+          "It assigns rewards or penalties to learn a decision policy",
+          "It simplifies complex datasets while preserving important variance"
+        ],
+        "correct_answer": "It simplifies complex datasets while preserving important variance",
+        "difficulty": "medium",
+        "difficulty_reason": "Tests conceptual understanding (\"how\")",
+        "explanation": "Principal Component Analysis is a dimensionality reduction technique that reduces dataset complexity while keeping important variance intact. The other options describe supervised learning, NLP preprocessing, and reinforcement learning.",
+        "source_excerpt": "dimensionality reduction techniques such as Principal Component Analysis simplify complex datasets while preserving important variance."
+      },
+      {
+        "id": 3,
+        "type": "mcq",
+        "question": "A developer wants a model to weigh relationships between all tokens in a sequence simultaneously rather than reading strictly word by word. Which feature of modern transformer architectures provides this capability?",
+        "options": [
+          "Self-attention mechanisms",
+          "Stopword removal",
+          "Lemmatization",
+          "Named entity recognition"
+        ],
+        "correct_answer": "Self-attention mechanisms",
+        "difficulty": "hard",
+        "difficulty_reason": "Requires reasoning or comparison (\"rather than\")",
+        "explanation": "Modern transformer architectures introduced self-attention mechanisms so models can weigh relationships among all tokens in a sequence at once instead of reading strictly word by word. The other options are NLP preprocessing steps.",
+        "source_excerpt": "Modern transformer architectures introduced self-attention mechanisms, allowing models to weigh relationships between all tokens in a sequence simultaneously rather than reading strictly word by word."
+      },
+      {
+        "id": 4,
+        "type": "mcq",
+        "question": "A machine learning model memorizes noise in its training data and performs poorly on unseen test data. Which approach helps engineers mitigate this issue?",
+        "options": [
+          "Applying stopword removal and lemmatization",
+          "Using K-Means clustering on unlabeled observations",
+          "Running named entity recognition on training data",
+          "Applying dropout and regularization"
+        ],
+        "correct_answer": "Applying dropout and regularization",
+        "difficulty": "hard",
+        "difficulty_reason": "Tests conceptual understanding (\"helps\")",
+        "explanation": "This scenario describes overfitting, which occurs when a model memorizes training noise and generalizes poorly to unseen data. Engineers mitigate overfitting with cross-validation, regularization, dropout, and larger representative datasets.",
+        "source_excerpt": "Overfitting occurs when a model memorizes noise in its training data and performs poorly on unseen test data; engineers mitigate overfitting using cross-validation, regularization, dropout, and larger representative datasets."
+      },
+      {
+        "id": 5,
+        "type": "true_false",
+        "question": "Machine Learning is a subfield of Artificial Intelligence that enables computer systems to learn patterns from data without being explicitly programmed for every rule.",
+        "correct_answer": true,
+        "difficulty": "medium",
+        "difficulty_reason": "Tests conceptual understanding (\"enables\")",
+        "explanation": "Machine Learning allows computer systems to learn from data and improve performance without explicit programming for every individual rule.",
+        "source_excerpt": "Machine Learning is a subfield of Artificial Intelligence that enables computer systems to learn patterns from data and improve performance without being explicitly programmed for every rule."
+      },
+      {
+        "id": 6,
+        "type": "true_false",
+        "question": "Supervised learning operates on unlabeled data to discover hidden structures, groupings, or compressed representations.",
+        "correct_answer": false,
+        "difficulty": "easy",
+        "difficulty_reason": "Direct factual recall or foundational definition check.",
+        "explanation": "Unsupervised learning operates on unlabeled data to discover hidden structures, groupings, or compressed representations. Supervised learning trains on labeled datasets paired with known output targets.",
+        "source_excerpt": "Unsupervised learning operates on unlabeled data to discover hidden structures, groupings, or compressed representations."
+      },
+      {
+        "id": 7,
+        "type": "true_false",
+        "question": "In Natural Language Processing, tokenization, stopword removal, lemmatization, and named entity recognition are key preprocessing steps.",
+        "correct_answer": true,
+        "difficulty": "medium",
+        "difficulty_reason": "Tests conceptual understanding (\"process\")",
+        "explanation": "The material explicitly identifies tokenization, stopword removal, lemmatization, and named entity recognition as key preprocessing steps in Natural Language Processing.",
+        "source_excerpt": "Natural Language Processing combines linguistics and machine learning so computers can analyze, interpret, and generate human language. Key preprocessing steps include tokenization, stopword removal, lemmatization, and named entity recognition."
+      },
+      {
+        "id": 8,
+        "type": "fill_blank",
+        "question": "______ combines linguistics and machine learning so computers can analyze, interpret, and generate human language.",
+        "correct_answer": "Natural Language Processing",
+        "difficulty": "easy",
+        "difficulty_reason": "Direct factual recall or foundational definition check.",
+        "explanation": "Natural Language Processing brings together linguistics and machine learning to enable computers to analyze, interpret, and generate human language.",
+        "source_excerpt": "Natural Language Processing combines linguistics and machine learning so computers can analyze, interpret, and generate human language."
+      },
+      {
+        "id": 9,
+        "type": "fill_blank",
+        "question": "When designing a system where an agent interacts with an environment, performs actions, and receives rewards or penalties to learn an optimal decision policy over time, engineers use ______.",
+        "correct_answer": "reinforcement learning",
+        "difficulty": "medium",
+        "difficulty_reason": "Longer multi-clause prompt",
+        "explanation": "Reinforcement learning relies on an agent interacting with an environment and receiving rewards or penalties from its actions to learn an optimal decision policy over time.",
+        "source_excerpt": "Reinforcement learning takes a different approach: an agent interacts with an environment, performs actions, and receives rewards or penalties in order to learn an optimal decision policy over time."
+      },
+      {
+        "id": 10,
+        "type": "fill_blank",
+        "question": "In supervised learning, algorithms train on labeled datasets containing input features paired with known output targets, making it well suited for tasks such as classification and ______.",
+        "correct_answer": "regression",
+        "difficulty": "medium",
+        "difficulty_reason": "Longer multi-clause prompt",
+        "explanation": "Because supervised learning uses labeled input-output pairs, it is well suited for both classification and regression tasks.",
+        "source_excerpt": "In supervised learning, algorithms train on labeled datasets containing input features paired with known output targets, making it well suited for tasks such as classification and regression."
+      }
+    ],
+    "metadata": {
+      "source_type": "text",
+      "word_count": 217,
+      "sentence_count": 10,
+      "chunk_count": 1,
+      "keywords": [
+        "Learning",
+        "Machine Learning",
+        "Data",
+        "Machine",
+        "Datasets",
+        "Computer",
+        "Supervised",
+        "Algorithms"
+      ],
+      "entities": [
+        "Machine Learning",
+        "Artificial Intelligence",
+        "Principal Component Analysis",
+        "Natural Language Processing"
+      ],
+      "requested_difficulty": "mixed",
+      "model_used": "gemini-helium"
+    }
+  },
+  {
     "id": "qz_a71f8d38",
     "title": "Machine Learning and AI Fundamentals Quiz",
     "topic": "Machine Learning & AI",
